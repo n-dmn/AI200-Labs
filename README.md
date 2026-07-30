@@ -2,6 +2,13 @@
 
 A collection of hands-on labs for the AI-200 course covering Azure container services, databases, messaging, and observability.
 
+## Certification
+
+These labs map to the **[Microsoft Certified: Azure AI Cloud Developer Associate](https://learn.microsoft.com/en-gb/credentials/certifications/azure-ai-cloud-developer-associate/?practice-assessment-type=certification)** certification. This credential validates your skills in building, deploying, and operating AI-enabled cloud applications on Azure — including containers, data and vector stores, messaging, security, and observability, all of which are exercised in the labs below.
+
+> [!TIP]
+> Use these hands-on labs **in parallel** with the official Microsoft Learn resources for the certification. The Learn modules provide the conceptual grounding and the free practice assessment, while these labs give you the practical, real-world experience. Working through both together reinforces the material and better prepares you for the exam. Start from the certification page above to find the linked learning paths and the practice assessment.
+
 ## Lab Index
 
 | Lab | Title | Link |
